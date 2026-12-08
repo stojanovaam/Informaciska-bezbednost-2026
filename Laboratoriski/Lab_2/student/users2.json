@@ -1,0 +1,10 @@
+{
+  "Marina": {
+    "hash": "$argon2id$v=19$m=65536,t=3,p=4$pb3XYqWEtQim8QSUZe4lHw$2tVjbNr8u5lsaL9loguFyH8SH+8xm5/vaImRqzSjwd0",
+    "status": "active",
+    "role": "user",
+    "secret": "X2BWUFKUIW52Z45LDOFXR3KQUXHCVQHC",
+    "last_step": 59873684,
+    "recovery": []
+  }
+}

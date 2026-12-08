@@ -1,0 +1,56 @@
+{
+  "index": "223202",
+  "format": "sid_hash = SHA-256( sid.encode() ), hex; created = време на најава, заокружено на час (UNIX секунди)",
+  "sessions": [
+    {
+      "username": "tamara",
+      "created": 1792123200,
+      "sid_hash": "8881b3a21d09222e8e8a9b8041b574ec5d18c8f9acff6e3da7734b8d8be8348e"
+    },
+    {
+      "username": "marija",
+      "created": 1792148400,
+      "sid_hash": "dc2d430286dc7bd153143938dace7f8140ac24995132e78e400d197b9928bb89"
+    },
+    {
+      "username": "filip",
+      "created": 1791741600,
+      "sid_hash": "dff4a411cef7ebc8b633418a283bcf8f4e2907939c1fc5545acffc782b18ce49"
+    },
+    {
+      "username": "katerina",
+      "created": 1790848800,
+      "sid_hash": "d45e5cdd59b00917c0b58a62a49657e1554b8eea69b3846cad8bae05fc8e040f"
+    },
+    {
+      "username": "223202",
+      "created": 1791763200,
+      "sid_hash": "331466101d270d0441644ebb74c1f4f9d573c5f5e9b2df05a96afc327acefe45"
+    },
+    {
+      "username": "nikola",
+      "created": 1790766000,
+      "sid_hash": "db56e7491039480eda0e4cf4b910b7a8e48ff325ff2cded00d726d12d4019a52"
+    },
+    {
+      "username": "sara",
+      "created": 1790870400,
+      "sid_hash": "5cd675935df4dec024a465dcfe87ddfe9e7b1e58fc0e480954d978b9f26edec5"
+    },
+    {
+      "username": "jovana",
+      "created": 1792299600,
+      "sid_hash": "84599e37d1aac99a2b66a1f77dffa375eaeee1c43c81f79ed522775943861154"
+    },
+    {
+      "username": "ana",
+      "created": 1792566000,
+      "sid_hash": "1314282aff384848f325e9341019a6576ea941077c11ee498e0f1802f07a4ddb"
+    },
+    {
+      "username": "admin",
+      "created": 1791172800,
+      "sid_hash": "0418c75793767870d5ebca5280c69dc86476667df9463ddce8ee9f9e7eb466a6"
+    }
+  ]
+}

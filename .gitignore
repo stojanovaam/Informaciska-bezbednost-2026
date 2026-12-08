@@ -1,0 +1,8 @@
+Auditoriski/
+.venv/
+__pycache__/
+*.pyc
+.vs/
+mfa.key
+*.zip
+Laboratoriski/Lab_1/student/*.png

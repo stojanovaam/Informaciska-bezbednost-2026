@@ -1,0 +1,66 @@
+{
+  "index": "223202",
+  "format": "hash = SHA-256( bytes.fromhex(salt) + лозинка.encode() ), hex",
+  "users": [
+    {
+      "username": "dimitar",
+      "salt": "c18e25e577c0c3be2c255690bbc3b5e4",
+      "hash": "a7e113a7fb97a187501678c636a487bcc78af59c678c88545189f2532acb6bed"
+    },
+    {
+      "username": "tamara",
+      "salt": "fd6e7db8e4bad2b674293043be7b78fb",
+      "hash": "cb05c8ede52375e0fcf5c6a2f42695f5d747f4d6497940371a517c86a949257e"
+    },
+    {
+      "username": "filip",
+      "salt": "788faf098fa2efde7f915b43eb31c4fa",
+      "hash": "b60cd336f284b3903f487e36d2ef1eaef829b885a86913d25d911bd109fa8509"
+    },
+    {
+      "username": "sara",
+      "salt": "0fd34975e9f3a77875ee1d8fc84b1180",
+      "hash": "e265808260f69a850a817e3476e52c6261a40966d35645f8b06535db9d7086b3"
+    },
+    {
+      "username": "ivana",
+      "salt": "222ba07b6a126e06f734ee056d9c9db9",
+      "hash": "cd118386607922037533da0b4ea6716282bb2ed71bbbafff70578f819fb45b62"
+    },
+    {
+      "username": "nikola",
+      "salt": "5c1b4fc9772ca6d8e1fb809fcd75bc7d",
+      "hash": "c1ea146cde0d8b024dccafb4fde3a244e22a608f7010c7d1ccda2085d1d05b7a"
+    },
+    {
+      "username": "katerina",
+      "salt": "4271ed000c2c3c720fdb170afc6154fa",
+      "hash": "e0f77bfb96c6895a1103a7a43248dfad7d2c02cfa8f205367d3f184351412b69"
+    },
+    {
+      "username": "223202",
+      "salt": "48a1574ea20cd244ab8b27a1d8fcde37",
+      "hash": "1214abd74c2374fb3d477d81fcf96502a30d8d17e6b230610277de3139e030c4"
+    },
+    {
+      "username": "ana",
+      "salt": "8d330ecd883964edd9496e543361ef43",
+      "hash": "20a2a029cc8d43a8231c5f63c47fec86e21af017f9702b9b41e680442a8ce1f5"
+    },
+    {
+      "username": "jovana",
+      "salt": "3e8204de39320cdcbf184e54e8132fe2",
+      "hash": "01c9e6b985e658b43a90251ae51448c9911ed99c097181dbdf84d487033de88f"
+    },
+    {
+      "username": "marko",
+      "salt": "0d76ad10cc2b2260ed63f9f2cff821bc",
+      "hash": "a92b2775eaeb5c06fe7630b050e4f6fc2ee40f5be47ac1d928d9283b0f9490a9"
+    },
+    {
+      "username": "goran",
+      "salt": "52384bea476ff8a888574e9c51d470f2",
+      "hash": "b85eecef1305272c1218cc289d78cf7de11277b9912ed6328cd4bde4e66f7850"
+    }
+  ]
+}
