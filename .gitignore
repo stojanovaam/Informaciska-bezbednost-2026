@@ -1,8 +1,12 @@
 Auditoriski/
+Predavanja/
+
 .venv/
 __pycache__/
 *.pyc
 .vs/
 mfa.key
 *.zip
+
+**/*kviz*
 Laboratoriski/Lab_1/student/*.png

@@ -1,0 +1,4 @@
+# Нивоата 1, 2 и 3 не бараат ниеден надворешен пакет (Python 3.9 или понова верзија).
+# Овие два се потребни само за napad_vrz_aplikacija.py (апликацијата во aplikacija/):
+argon2-cffi
+cryptography
